@@ -35,8 +35,7 @@
         void UnExecute();
 За управление вызовами команд отвечают соответствующие коммандеры, унаследованные от абстрактного класса RepaintablePackageViewUpdateCommander.
 
-- **IChainable< 
-T >**
+- **IChainable< T >**
 Интерфейс для реализации цепочки обязанностей между реализациями одного интерфейса или наследниками одного абстрактного класса.
 Примеры реализации: DataParser, PackagePresenter и др.
 Методы:
@@ -93,10 +92,10 @@ T >**
 Описание контейнера для управления коллекцией линий, отображающихся на сцене. 
 Пример реализации: SlamLinesContainer.
 Методы:
-        bool Exists(int id1, int id2);
-        T Get(int id1, int id2);
-        bool TryGet(int id1, int id2, out T line);
-        void Remove(int id1, int id2);
+`        bool Exists(int id1, int id2);`
+        `T Get(int id1, int id2);`
+        `bool TryGet(int id1, int id2, out T line);`
+        `void Remove(int id1, int id2);`
 
 - **DataParser**
 Абстрактный класс для создания новых реализаций парсинга для разных типов пакетов.
