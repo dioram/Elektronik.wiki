@@ -14,12 +14,12 @@
 ### Ключевые интерфейсы и абстрактные классы
 - **IPackage**
 Позволяет добавлять новые типы пакетов. 
-Примеры реализаций: SlamPackage, TrackingPackage.
-Свойства:
+**Примеры реализаций:** SlamPackage, TrackingPackage.
+**Свойства:**
 ```
-   PackageType Type { get; }
-        int Timestamp { get; }
-bool IsKey { get; }
+    PackageType Type { get; }
+    int Timestamp { get; }
+    bool IsKey { get; }
 ```
 Свойство Timestamp содержит временную метку, а свойство IsKey показывает ключевые пакеты, для которых необходим вывод информации на табло.
 
