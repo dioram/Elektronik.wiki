@@ -16,7 +16,7 @@
 Позволяет добавлять новые типы пакетов. 
 Примеры реализаций: SlamPackage, TrackingPackage.
 Свойства:
-`        PackageType Type { get; }
+        `PackageType Type { get; }
         int Timestamp { get; }
         bool IsKey { get; }`
 Свойство Timestamp содержит временную метку, а свойство IsKey показывает ключевые пакеты, для которых необходим вывод информации на табло.
