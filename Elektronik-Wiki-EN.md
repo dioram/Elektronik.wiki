@@ -9,7 +9,7 @@ Offline version is designed to process files that store data, obtained by tracki
 Offline version is designed to recieve packages via TCP. In this version you can not rewind time back. Drawing received packets on the scene takes place in realtime.
 
 ### Quick start
-<required to write> tutorial </required to write>
+< required to write > tutorial </ required to write >
 
 ## Basic interfaces and abstract classes
 - **IPackage**
