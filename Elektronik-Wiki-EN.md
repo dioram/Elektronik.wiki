@@ -129,7 +129,7 @@ It describe container for manage the collection of lines displayed on scene.
 
 **Implementation example:** SlamLinesContainer.
 
-**Методы:**
+**Methods:**
 ```
     bool Exists(int id1, int id2);
     T Get(int id1, int id2);
