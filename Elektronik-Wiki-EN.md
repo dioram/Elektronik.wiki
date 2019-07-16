@@ -48,7 +48,7 @@ Allows you to add new commands for manage the states of objects in the scene.
     void Execute();
     void UnExecute();
 ```
-All commanders are inherited from abstract class _RepaintablePackageViewUpdateCommander_. This commanders manages the calls of corresponding commands.
+All commanders are inherited from abstract class _PackageViewUpdateCommander_. This commanders manages the calls of corresponding commands.
 
 - **IChainable< T >**
 
