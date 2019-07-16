@@ -196,4 +196,5 @@ Abstract class for creating of new implementations of parser for different types
 
 ### Connections between basic elements of program
 
-![](https://user-images.githubusercontent.com/29245436/60519197-bdf97280-9ceb-11e9-8bee-d72e386d57b7.png)
+![](https://user-images.githubusercontent.com/29245436/61288206-4e957f80-a7cf-11e9-81bd-ea342c969c29.png)
+
