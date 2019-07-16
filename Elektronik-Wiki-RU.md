@@ -48,7 +48,7 @@
     void Execute();
     void UnExecute();
 ```
-За управление вызовами команд отвечают соответствующие коммандеры, унаследованные от абстрактного класса _RepaintablePackageViewUpdateCommander_.
+За управление вызовами команд отвечают соответствующие коммандеры, унаследованные от абстрактного класса _PackageViewUpdateCommander_.
 
 - **IChainable< T >**
 
