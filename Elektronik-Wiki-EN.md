@@ -160,39 +160,22 @@ Abstract class for creating of new implementations of parser for different types
     }
     public abstract int Parse(byte[] data, int startIdx, out IPackage result);
 ```
-//TODO: DELETE
-> _- **RepaintablePackageViewUpdateCommander**_
 
-> _Абстрактный класс, описывающий отрисовку на сцене отдельной группы объектов. _
+- **RepaintablePackagePresenter**
 
-> _**Примеры реализации:** SlamPackageCommander, TrackingPackageCommander._
+Абстрактный класс, описывающий перерисовку на сцене табло с значениями.
 
-> _**Методы:**_
-> _```_
->     _public abstract void Repaint();_
->     _public abstract void Clear();_
-> _```_
-> _Также наследует из _PackageViewUpdateCommander_ функцию _GetCommands_, задача которой – описать правила выбора и запуска последовательных команд, и вернуть их пользователю._
-> _```_
->     _public abstract LinkedList<IPackageViewUpdateCommand> GetCommands(IPackage pkg);_
-> _```_
+_**Примеры реализации:** SlamPackageInfoPresenter, TrackingPackagePresenter.
 
-> _//TODO: check to delete_
-> _- **RepaintablePackagePresenter**_
-
-> _Абстрактный класс, описывающий перерисовку на сцене табло с значениями. _
-
-> _**Примеры реализации:** SlamPackageInfoPresenter, TrackingPackagePresenter. _
-
-> _**Методы:**_
-> _```_
->     _public abstract void Repaint();_
->     _public abstract void Clear();_
-> _```_
-> _Также наследует из _PackagePresenter_ функцию _Present_, задача которой – выбрать презентера для отрисовки информации из пакета на табло. _
-> _```_
->     _public abstract void Present(IPackage package);_
-> _```_
+_**Методы:**
+```
+    _public abstract void Repaint();
+    _public abstract void Clear();
+```
+Также наследует из _PackagePresenter_ функцию _Present_, задача которой – выбрать презентера для отрисовки информации из пакета на табло.
+```
+    public abstract void Present(IPackage package);
+```
 
 ### Connections between basic elements of program
 
