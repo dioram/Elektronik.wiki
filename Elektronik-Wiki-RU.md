@@ -162,22 +162,6 @@
     public abstract int Parse(byte[] data, int startIdx, out IPackage result);
 ```
 
-- **RepaintablePackageViewUpdateCommander** //ЭТОТ ФУНКЦИОНАЛ ДОЛЖЕН БЫТЬ РЕАЛИЗОВАН В MAP.CS, ЧТОБЫ КОММАНДЕР НЕ ОТВЕЧАЛ ЗА ПЕРЕРИСОВКУ
-
-Абстрактный класс, описывающий отрисовку на сцене отдельной группы объектов. 
-
-**Примеры реализации:** SlamPackageCommander, TrackingPackageCommander.
-
-**Методы:**
-```
-    public abstract void Repaint();
-    public abstract void Clear();
-```
-Также наследует из _PackageViewUpdateCommander_ функцию _GetCommands_, задача которой – описать правила выбора и запуска последовательных команд, и вернуть их пользователю.
-```
-    public abstract LinkedList<IPackageViewUpdateCommand> GetCommands(IPackage pkg);
-```
-
 - **RepaintablePackagePresenter**
 
 Абстрактный класс, описывающий перерисовку на сцене табло с значениями. 
