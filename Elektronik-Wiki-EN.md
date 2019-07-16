@@ -163,16 +163,16 @@ Abstract class for creating of new implementations of parser for different types
 
 - **RepaintablePackagePresenter**
 
-Абстрактный класс, описывающий перерисовку на сцене табло с значениями.
+Abstract class that describes redrawing of scoreboard with values on a scene.
 
-_**Примеры реализации:** SlamPackageInfoPresenter, TrackingPackagePresenter.
+**Implementation examples:** SlamPackageInfoPresenter, TrackingPackagePresenter.
 
-_**Методы:**
+**Methods:**
 ```
     _public abstract void Repaint();
     _public abstract void Clear();
 ```
-Также наследует из _PackagePresenter_ функцию _Present_, задача которой – выбрать презентера для отрисовки информации из пакета на табло.
+It inherits _Present_ function from _PackagePresenter. This function should choose presenter for drawing information from package on scoreboard.
 ```
     public abstract void Present(IPackage package);
 ```
