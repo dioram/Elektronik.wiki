@@ -1,7 +1,7 @@
 ## Data format compatible with Elektronik
 Currently Elektronik suports 2 data types:
 - SLAM algorithm map data _(SlamPackage)_
-- data on trajectory of the tracked object (for example, VR Helmet) _(Tracking Package)_
+- data on trajectory of the tracked object (for example, VR HMD) _(Tracking Package)_
 
 ## SlamPackage
 The map consists of a cloud of points and a graph of connectedness of observations. The following is the format of the SLAM map data.
