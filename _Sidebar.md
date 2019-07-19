@@ -5,5 +5,5 @@
     * [API](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Home)
   * [Elektronik Wiki RU](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Elektronik-Wiki-RU)
     * [Использование](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Использование)
-    * [Протокол передачи данных](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Home)
+    * [Протокол передачи данных](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Протокол-передачи-данных)
     * [API](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Home)
