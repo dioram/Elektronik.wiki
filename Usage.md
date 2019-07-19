@@ -3,7 +3,7 @@ Work with Elektronik Tools 2.0 starts from the main menu.
 
 In the main menu you can select one of the modes of interaction with the Electronics.
 1. [Online mode](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Usage#Online) - data is transferred via TCP connection.
-2. [Ofline mode](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Usage#Offline) - data is read from file.
+2. [Offline mode](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Usage#Offline) - data is read from file.
 
 You can view the format of the input data on [this page](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Data-transfer-protocol).
 
