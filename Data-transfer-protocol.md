@@ -1,4 +1,4 @@
-### Data format compatible with Elektronik
+## Data format compatible with Elektronik
 Currently Elektronik suports 2 data types:
 - SLAM algorithm map data _(SlamPackage)_
 - data on trajectory of the tracked object (for example, VR Helmet) _(Tracking Package)_
@@ -26,7 +26,7 @@ As mentioned earlier, map consists two types of objects - points and observation
 The protocol provides a concept of actions, i.e. object recieved along with some actions and their arguments. Thus in future we will be able to expand list of actions on objects.
 Description of these objects presented in following tables.
 
-## SLAM Object
+### SLAM Object
 
 | **FIELD NAME**             | **SIZE**         | **DESCRIPTION**                                                           |
 | ------------------------ | ------------------ | ---------------------------------------------------------------------- |
