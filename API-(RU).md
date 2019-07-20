@@ -1,11 +1,12 @@
 # Ключевые интерфейсы и абстрактные классы
-- **IPackage**
+
+## IPackage
 
 Позволяет добавлять новые типы пакетов. 
 
 **Примеры реализаций:** SlamPackage, TrackingPackage.
 
-**Свойства:**
+### Свойства:
 ```
     PackageType Type { get; }
     int Timestamp { get; }
@@ -13,47 +14,47 @@
 ```
 Свойство _Timestamp_ содержит временную метку, а свойство _IsKey_ показывает ключевые пакеты, для которых необходим вывод информации на табло.
 
-- **ICSConverter**
+## ICSConverter
 
 Дает возможность настраивать переход между системами координат из полученных в отображаемые для различных видов пакетов.
  
 **Пример реализации:** Camera2Unity3dPackageConverter.
 
-**Методы:**
+### Методы:
 ```
     void Convert(ref Vector3 pos, ref Quaternion rot);
 ```
 
-- **IPackageViewUpdateCommand**
+## IPackageViewUpdateCommand
 
 Позволяет добавлять новые команды для управления состояниями объектов на отображаемой сцене.
 
 **Примеры реализации:** AddCommand, ClearCommand, PostProcessingCommand и др.
 
-**Методы:**
+### Методы:
 ```
     void Execute();
     void UnExecute();
 ```
 За управление вызовами команд отвечают соответствующие коммандеры, унаследованные от абстрактного класса _PackageViewUpdateCommander_.
 
-- **IChainable< T >**
+## IChainable< T >
 
 Интерфейс для реализации цепочки обязанностей между реализациями одного интерфейса или наследниками одного абстрактного класса.
 
 **Примеры реализации:** DataParser, PackagePresenter и др.
 
-**Методы:**
+### Методы:
 ```
     IChainable<T> SetSuccessor(IChainable<T> link);
 ```
-- **IPointsMeshObject**
+## IPointsMeshObject
 
 Минимальная единица для отрисовки на сцене – точка. Этот интерфейс позволяет описать как классы самих точек, так и составные из них объекты.
 
 **Примеры реализации:** PointsMeshObject, TetrahedronsMeshObjects.
 
-**Свойства и методы:**
+### Свойства и методы:
 ```
     int MaxPointsCount { get; }
     void Get(int idx, out Vector3 tetrahedronCG, out Color color);
@@ -66,13 +67,13 @@
     void Clear();
 ```
 
-- **IFastPointsCloud**
+## IFastPointsCloud
 
 Описывает более высокоуровневую сущность над объектами, реализующими интерфейс IPointsMeshObject. 
 
 **Пример реализации:** FastPointCloud.
 
-**Методы:**
+### Методы:
 ```
     bool Exists(int idx);
     void Get(int idx, out Vector3 position, out Color color);
@@ -85,13 +86,13 @@
     void GetAll(out int[] indices, out Vector3[] positions, out Color[] colors);
 ```
 
-- **ICloudObjectsContainer<T> : IEnumerable<T>, IEnumerable**
+## ICloudObjectsContainer<T> : IEnumerable<T>, IEnumerable
 
 Описание контейнера для управления коллекцией объектов, отображающихся на сцене. 
 
 **Примеры реализации:** SlamPointsContainer, SlamObservationsContainer.
 
-**Методы:**
+### Методы:
 ```
     int Add(T obj);
     void AddRange(T[] objects);
@@ -110,13 +111,13 @@
     void Update(T obj);
 ```
 
-- **ISlamLinesContainer<T> : ICloudObjectsContainer<T>**
+## ISlamLinesContainer<T> : ICloudObjectsContainer<T>
 
 Описание контейнера для управления коллекцией линий, отображающихся на сцене. 
 
 **Пример реализации:** SlamLinesContainer.
 
-**Методы:**
+### Методы:
 ```
     bool Exists(int id1, int id2);
     T Get(int id1, int id2);
@@ -124,13 +125,13 @@
     void Remove(int id1, int id2);
 ```
 
-- **DataParser**
+## DataParser
 
 Абстрактный класс для создания новых реализаций парсинга для разных типов пакетов.
 
 **Примеры реализации:** SlamPackageParser, TrackingPackageParser.
 
-**Поля и методы:**
+### Поля и методы:
 ```
     protected ICSConverter m_converter;
     protected DataParser m_successor;
@@ -140,13 +141,13 @@
     public abstract int Parse(byte[] data, int startIdx, out IPackage result);
 ```
 
-- **RepaintablePackagePresenter**
+## RepaintablePackagePresenter
 
 Абстрактный класс, описывающий перерисовку на сцене табло с значениями. 
 
 **Примеры реализации:** SlamPackageInfoPresenter, TrackingPackagePresenter. 
 
-**Методы:**
+### Методы:
 ```
     public abstract void Repaint();
     public abstract void Clear();
@@ -156,6 +157,6 @@
     public abstract void Present(IPackage package);
 ```
 
-### Связи основных элементов системы
+## Связи основных элементов системы
 
 ![](https://user-images.githubusercontent.com/29245436/61288206-4e957f80-a7cf-11e9-81bd-ea342c969c29.png)
