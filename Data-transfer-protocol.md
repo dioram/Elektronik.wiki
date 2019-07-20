@@ -1,7 +1,7 @@
 ## Data format compatible with Elektronik
 Currently Elektronik suports 2 data types:
 - SLAM algorithm map data _(SlamPackage)_
-- data on trajectory of the tracked object (for example, VR HMD) _(Tracking Package)_
+- data on track of the tracked object (for example, VR HMD) _(Tracking Package)_
 
 ### SlamPackage
 The map consists of a cloud of points and a graph of connectedness of observations. The following is the format of the SLAM map data.
@@ -63,7 +63,7 @@ Any action consists of an action identifier and its arguments, i.e. action can b
 
 ### TrackingPackage
 
-Tracking package contains information about the movement of the tracked object. VR Helmet can be such object. This package can contain information about several paths at once, which allows analyzing the behavior of tracking algorithm relative to the reference path or path obtained using different algorithm.
+Tracking package contains information about the movement of the tracked object. VR Helmet can be such object. This package can contain information about several tracks at once, which allows analyzing the behavior of tracking algorithm relative to the reference track or track obtained using different algorithm.
 
 | **FIELD NAME**        | **SIZE**           | **DESCRIPTION**                                                        |
 | --------------------- | ------------------ | ---------------------------------------------------------------------- |
@@ -71,15 +71,15 @@ Tracking package contains information about the movement of the tracked object. 
 | TIMESTAMP             | 4 BYTES (INT32)    | Some package identifier, for example, system timestamp.                |
 | ISKEY                 | 1 BYTE (BOOLEAN)   | It determines whether a given package is key or not. Key packages can be displayed in elektronik in special way.                                                                               |
 | COUNT OF TRACKS       | 4 BYTES (INT32)    | Count of tracks to change in this package.                             |
-| PATHS                 | N/A                | Consistently located descriptions of changes of path.                  |
+| TRACKS                | N/A                | Consistently located descriptions of changes of tracks.                 |
 
-Presently, the tracking package quite simple but in the future it is also planned to add to it the actions concept. In following table presented path format.
+Presently, the tracking package quite simple but in the future it is also planned to add to it the actions concept. In following table presented track format.
 
 | **FIELD NAME**  | **SIZE**         | **DESCRIPTION**                                                                   |
 | ----------------| ---------------- | ----------------------------------------------------------------------------------|
-| ID              | 4 BYTES (INT32)  | Path identifier. Using the identifier you can select paths to be modified. Each new identifier means creation of new path.                                                                                   |
+| ID              | 4 BYTES (INT32)  | Track identifier. Using the identifier you can select tracks to be modified. Each new identifier means creation of new track.                                                                              |
 | POSITION        | 12 BYTES (FLOAT3)| Relative offset of tracked object.                                                |
-| ROTATION        | 16 BYTES (FLOAT4)| Quaternion of relative offset of trakced object (WXYZ).                           |
+| ROTATION        | 16 BYTES (FLOAT4)| Quaternion of relative offset of tracked object (WXYZ).                           |
 | COLOR           | 3 BYTES (RGB)    | Each object leaves a trail when moving. This parameter means color of this trail. |
 
 ## File format for offline mode
