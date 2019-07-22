@@ -50,8 +50,8 @@ When you select offline mode you will see the settings window.
 
 On window can see the following settings:
 
-1. IP address of TCP server from which data will be recieved.
-2. TCP Server port from which data will be recieved.
+1. IP address of TCP server from which data will be received.
+2. TCP Server port from which data will be received.
 3. Scaling factor of input data.
 
 After setting all required settings it is necessary click Load button. If button is disabled check the IP address and port. Note that connection is not established immediately by pressing the Load button, therefore you can load scene even if server is not work yet.
