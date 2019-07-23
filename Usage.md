@@ -1,74 +1,74 @@
-Work with Elektronik Tools 2.0 starts from the main menu.
+The work with Elektronik Tools 2.0 starts from the main menu.
 ![image](https://user-images.githubusercontent.com/8929511/61525196-95c67f00-aa20-11e9-9f2f-55bd3658db8b.png)
 
 In the main menu you can select one of the modes of interaction with the Electronics.
 1. [Online mode](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Usage#Online) - data is transferred via TCP connection.
-2. [Offline mode](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Usage#Offline) - data is read from file.
+2. [Offline mode](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Usage#Offline) - data is read from a file.
 
 You can view the format of the input data on [this page](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Data-transfer-protocol).
 
 # Offline
 
-When you select offline mode you will see the settings window.
+When you select the offline mode you will see the settings window.
 ![offline mode settings](https://user-images.githubusercontent.com/8929511/61525873-f73b1d80-aa21-11e9-88a7-36ff4d81be26.png)
 
-In this window you can select file and specify the scaling factor which will be applied to read data.
-After the file selection it is necessary to click Load button. If Load button is disabled it means that file was not found and you have to check path to it.
+In this window you can select a file and specify the scaling factor which will be applied to read data.
+After the file selection it is necessary to click Load button. If Load button is disabled it means that the file has not been found and you have to check the path to it.
 
-After successful file loading you will see the following window.
+After the successful file loading you will see the following window.
 
 ![offline mode user interface](https://user-images.githubusercontent.com/8929511/61530039-a3353680-aa2b-11e9-8c54-56641e8893bd.png)
 
-If file is large enough it is necessary to wait until it is processed.
+If the file is large enough it is necessary to wait until it is processed.
 
 The picture above indicates the following controls and display information:
 
-1. Start playing events from file. Playback can be quite slow because packages and information about them are redrawn for all packages. For fast rewind use slider (see p.16).
+1. Start playing events from file. Playback can be quite slow because packages and information about them are redrawn for all packages. For a fast rewind use the slider (see p.16).
 2. Pause playback.
 3. Stop playback. It stops playing and clears the scene. Also you can use it just to clean scene. 
-4. Rewind to previous key event.
-5. Rewind to next key event.
+4. Rewind to the previous key event.
+5. Rewind to the next key event.
 6. Turn on/off display of the cloud points. Adding points to the cloud does not turn off.
 7. Turn on/off display of the tracks (In developing).
 8. Turn on/off display of the observations. Adding observations to the visibility graph does not turn off. 
 9. Reserved.
-10. Switch camera type (presently implemented only free camera).
+10. Switch of camera type (presently implemented only free camera).
 11. Switch to VR mode (see [VR mode](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Usage#vr-mode)).
 12. Return to the offline mode settings menu.
 13. Turn on/off tracking substitution (see [VR mode](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Usage#vr-mode)).
 14. Event information window.
-15. Objects with "special" information will be listed in this area. Enumerations will be presented in the form of buttons, by clicking on which the camera will move to the object and information about this object will appear in the upper center of the screen.
-16. Event rewind slider. With this slider you can rewind events. During rewind, information is not drawn for each of the rewind events. Redrawing occurs only on the event to which you want to rewind. Therefore, rewinding is faster than playing.
+15. Objects with "special" information will be listed in this area. Enumerations will be presented in the form of buttons. After clicking them the camera will move to the object and information about this object will appear in the upper part of the screen.
+16. Event rewind slider. With this slider you can rewind events. During the rewind, the information is not drawn for each of the rewinded events. Redrawing occurs only for the event to which you want to rewind. Therefore, rewinding is faster than playing.
 
 Also p. 4 and p. 5 can be applied by pressing `[` and `]` keys respectively.
 
 # Online
 
-When you select offline mode you will see the settings window.
+When you select the online mode you will see the settings window.
 
 ![Online mode settings](https://user-images.githubusercontent.com/8929511/61531378-50f61480-aa2f-11e9-9bf8-22d3e7fc14c3.png)
 
-On window can see the following settings:
+At this window you can see the following settings:
 
-1. IP address of TCP server from which data will be received.
-2. TCP Server port from which data will be received.
+1. IP address of TCP server from which the data will be recieved.
+2. TCP Server port from which the data will be recieved.
 3. Scaling factor of input data.
 
-After setting all required settings it is necessary click Load button. If button is disabled check the IP address and port. Note that connection is not established immediately by pressing the Load button, therefore you can load scene even if server is not work yet.
+After setting all required settings it is necessary to click the Load button. If the button is disabled check the IP address and port. Note that connection is not established immediately by pressing the Load button, therefore you can load scene even if the server does not work yet.
 
-After you will go to the next scene.
+After that you will go to the next scene.
 
 ![image](https://user-images.githubusercontent.com/8929511/61531825-aaab0e80-aa30-11e9-9107-71de31161d87.png)
 
-Unlike offline mode, there is no playback control in online mode and also some UI elements are missing for improve preformance.
+Unlike the offline mode, there is no playback control in online mode and also some UI elements are missing for improved performance.
 
-Management in online mode is as follows:
+Management in the online mode is as follows:
 
-1. Clearing scene. Do not use it while recieving data! Updating the map take place in increment style so premature cleaning will result in an error.
+1. Clearing the scene. Do not use it while receiving the data! Updating the map takes place incrementially so premature cleaning will result in an error.
 2. Reconnection to server with the address specified earlier in settings menu. 
 3. Connection status.
 
 # VR Mode
-This mode works only if you have connected VR helmet and it supported by Unity (for example, if it supported in SteamVR). In VR mode you will see scene from VR helmet and watch process of  building map.
+This mode works only if you have connected a VR helmet and it is supported by Unity (for example, if it is supported in SteamVR). In the VR mode you will see the scene from VR helmet and watch the process of building a map.
 
-In this mode you can bind to position of connected helmet or replace this position with coordinates that are generated by your algorithm. You can tune behavior in "VR Settings" from [online mode](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Usage#Оnline) or [offline mode](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Usage#Offline).
+In this mode you can bind the position of the connected helmet or replace this position with coordinates that are generated by your algorithm. In "VR Settings" you can switch between [online mode](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Usage#Оnline) and [offline mode](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Usage#Offline).
