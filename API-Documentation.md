@@ -12,11 +12,11 @@ Allows you to add new types of packages.
     int Timestamp { get; }
     bool IsKey { get; }
 ```
-The _IsKey_ property shows key packages for which information is required to display on the panel.
+The _IsKey_ property shows the key packages for which the information is required to be displayed on the panel.
 
 ## ICSConverter
 
-Allows you to customize the transition between coordinate systems from received to displayed for different types of packages.
+Allows you to customize the transition from received coordinate systems to those displayed for different types of packages.
  
 **Implementation examples:** Camera2Unity3dPackageConverter.
 
@@ -27,7 +27,7 @@ Allows you to customize the transition between coordinate systems from received 
 
 ## IPackageViewUpdateCommand
 
-Allows you to add new commands for manage the states of objects in the scene.
+Allows you to add new commands for managing the states of objects in the scene.
 
 **Implementation examples:** AddCommand, ClearCommand, PostProcessingCommand and etc.
 
@@ -50,7 +50,7 @@ This interface implements Chain of Responsibility between implementations of one
 ```
 ## IPointsMeshObject
 
-The minimal unit for drawing on scene is a point. This interface allows you describe classes of points and composite objects.
+The minimal unit for drawing at the scene is a point. This interface allows you to describe classes of points and composite objects.
 
 **Implementation examples:** PointsMeshObject, TetrahedronsMeshObjects.
 
@@ -69,7 +69,7 @@ The minimal unit for drawing on scene is a point. This interface allows you desc
 
 ## IFastPointsCloud
 
-It describes more high-level entity from objects that implement interface IPointsMeshObject.
+It describes a more high-level entity from objects that implement interface IPointsMeshObject.
 
 **Implementation example:** FastPointCloud.
 
@@ -88,7 +88,7 @@ It describes more high-level entity from objects that implement interface IPoint
 
 ## ICloudObjectsContainer<T> : IEnumerable<T>, IEnumerable
 
-It describe container for manage the collection of objects displayed on scene.
+It describes container for managing the collection of objects displayed at the scene.
 
 **Implementation examples:** SlamPointsContainer, SlamObservationsContainer.
 
@@ -113,7 +113,7 @@ It describe container for manage the collection of objects displayed on scene.
 
 ## ISlamLinesContainer<T> : ICloudObjectsContainer<T>
 
-It describe container for manage the collection of lines displayed on scene.
+It describes a container for managing the collection of lines displayed at the scene.
 
 **Implementation example:** SlamLinesContainer.
 
@@ -151,7 +151,7 @@ Abstract class for creating of new implementations of parser for different types
 
 ## RepaintablePackagePresenter
 
-Abstract class that describes redrawing of scoreboard with values on a scene.
+Abstract class that describes redrawing of scoreboard with values at the scene.
 
 **Implementation examples:** SlamPackageInfoPresenter, TrackingPackagePresenter.
 
@@ -160,7 +160,7 @@ Abstract class that describes redrawing of scoreboard with values on a scene.
     _public abstract void Repaint();
     _public abstract void Clear();
 ```
-It inherits _Present_ function from _PackagePresenter. This function should choose presenter for drawing information from package on scoreboard.
+It inherits _Present_ function from _PackagePresenter. This function should choose a presenter for drawing the information from package on scoreboard.
 ```
     public abstract void Present(IPackage package);
 ```
