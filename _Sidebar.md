@@ -1,7 +1,7 @@
 * [Home](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Home)
   * [English language](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Elektronik-Wiki-EN)
     * [Usage](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Usage)
-    * [Data transfering protocol](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Data-transfer-protocol)
+    * [Data transfer protocol](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Data-transfer-protocol)
     * [API](https://github.com/dioram/Elektronik-Tools-2.0/wiki/API-Documentation)
   * [Русский язык](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Elektronik-Wiki-RU)
     * [Использование](https://github.com/dioram/Elektronik-Tools-2.0/wiki/Использование)
