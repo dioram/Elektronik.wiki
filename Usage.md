@@ -64,7 +64,7 @@ Unlike the offline mode, there is no playback control in online mode and also so
 
 Management in the online mode is as follows:
 
-1. Clearing the scene. Do not use it while receiving the data! Updating the map takes place incrementially so premature cleaning will result in an error.
+1. Clearing the scene. Do not use it while receiving the data! Updating the map takes place incrementally so premature cleaning will result in an error.
 2. Reconnection to server with the address specified earlier in settings menu. 
 3. Connection status.
 
