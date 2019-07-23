@@ -1,5 +1,5 @@
 ## Data format compatible with Elektronik
-Currently Elektronik suports 2 data types:
+Currently Elektronik supports 2 data types:
 - SLAM algorithm map data _(SlamPackage)_
 - data on track of the tracked object (for example, VR HMD) _(Tracking Package)_
 
@@ -16,7 +16,7 @@ The map consists of a cloud of points and a graph of connectedness of observatio
 | COUNT OF OBJECTS         | 4 BYTES (INT32)    | Count of objects in package (i.e. points + observations).              |
 | OBJECTS                  | N/A                | Consistently located objects.                                          |
 
-The map is built in an incremental style, so packages must contain only information about the objects on which operations are performed.
+The map is built incrementally, so packages must contain only information about the objects on which operations are performed.
 It should also be noted that the drawing of map in Elektronik take place in several stages:
 1. adding new objects to the map;
 2. update of the objects already added to objects map (color change, moving, etc.);
