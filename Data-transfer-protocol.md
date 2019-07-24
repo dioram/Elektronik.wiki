@@ -88,12 +88,12 @@ The file format for offline mode is presented in the following table.
 
 | **FIELD NAME**        | **SIZE**         | **DESCRIPTION**                                                           |
 | --------------------- | ---------------- | ------------------------------------------------------------------------- |
-| MAGICK NUMBER 1       | 4 BYTES (INT32)  | Magick number. Serves for checking the integrity of the file. *0xDEADBEEF*|
+| MAGIC NUMBER 1        | 4 BYTES (INT32)  | Magic number. Serves for checking the integrity of the file. *0xDEADBEEF* |
 | DATA PACKAGES         | N/A              | Consistently located previously described data packages.                  |
-| MAGICK NUMBER 2       | 4 BYTES (INT32)  | Magick number. Serves for checking the integrity of the file. *0xDEADBEEF*|
+| MAGIC NUMBER 2        | 4 BYTES (INT32)  | Magic number. Serves for checking the integrity of the file. *0xDEADBEEF* |
 | COUNT OF PACKAGES     | 4 BYTES (INT32)  | Count of packages contained in the file.                                  |
 | OFFSET TABLE          | 4 BYTES (INT32) * 'NUMBER OF PACKAGES' | The table contains package offsets in the file from the beginnig.                                                                                                              |
-| OFFSET TO MAGICK NUMBER 2 | 4 BYTES (INT32) | Offset to the second magick number.                                    |
+| OFFSET TO MAGIC NUMBER 2  | 4 BYTES (INT32) | Offset to the second magic number.                                     |
 
 ## Data transfer protocol in online mode
 
