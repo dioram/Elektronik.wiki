@@ -37,7 +37,7 @@ A Description of these objects is presented in the following tables.
 
 **Actions with the point**
 
-Any action consisis of an action identifier and its arguments, i.e. action can be written as <ID><ARG1><ARG2><ARG3>..<ARGN>.
+Any action consisis of an action identifier and its arguments, i.e. action can be written as \<ID\>\<ARG1\>\<ARG2\>\<ARG3\>..\<ARGN\>.
 
 | **ACTION ID**   | **ACTION**               | **DESCRIPTION**                                                           |
 | --------------- | ------------------------ | ------------------------------------------------------------------------- |
@@ -50,7 +50,7 @@ Any action consisis of an action identifier and its arguments, i.e. action can b
 
 **Action with the observation**
 
-Any action consists of an action identifier and its arguments, i.e. action can be written as <ID><ARG1><ARG2><ARG3>..<ARGN>.
+Any action consists of an action identifier and its arguments, i.e. action can be written as \<ID\>\<ARG1\>\<ARG2\>\<ARG3\>..\<ARGN\>.
 
 | **ACTION ID**   | **ACTION**               | **DESCRIPTION**                                                           |
 | --------------- | ------------------------ | ------------------------------------------------------------------------- |
