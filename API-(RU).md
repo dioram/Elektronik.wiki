@@ -4,7 +4,7 @@
 
 Позволяет добавлять новые типы пакетов. 
 
-**Примеры реализаций:** SlamPackage, TrackingPackage.
+**Примеры реализаций:** [SlamPackage](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Common/Data/Packages/SlamPackage.cs), [TrackingPackage](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Common/Data/Packages/TrackingPackage.cs).
 
 ### Свойства:
 ```
@@ -18,7 +18,7 @@
 
 Дает возможность настраивать переход между системами координат из полученных в отображаемые для различных видов пакетов.
  
-**Пример реализации:** Camera2Unity3dPackageConverter.
+**Пример реализации:** [Camera2Unity3dPackageConverter](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Common/Data/Converters/Camera2Unity3dPackageConverter.cs).
 
 ### Методы:
 ```
@@ -29,7 +29,7 @@
 
 Позволяет добавлять новые команды для управления состояниями объектов на отображаемой сцене.
 
-**Примеры реализации:** AddCommand, ClearCommand, PostProcessingCommand и др.
+**Примеры реализации:** [AddCommand](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Common/PackageViewUpdateCommandPattern/Slam/AddCommand.cs), [ClearCommand](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Common/PackageViewUpdateCommandPattern/Slam/ClearCommand.cs), [PostProcessingCommand](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Common/PackageViewUpdateCommandPattern/Slam/PostProcessingCommand.cs) и др.
 
 ### Методы:
 ```
@@ -42,7 +42,7 @@
 
 Интерфейс для реализации цепочки обязанностей между реализациями одного интерфейса или наследниками одного абстрактного класса.
 
-**Примеры реализации:** DataParser, PackagePresenter и др.
+**Примеры реализации:** [DataParser](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Common/Data/Parsers/DataParser.cs), [PackagePresenter](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Common/Presenters/PackagePresenter.cs), [SlamPackagePresenter (online)](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Online/Presenters/SlamPackagePresenter.cs) и др.
 
 ### Методы:
 ```
@@ -52,7 +52,7 @@
 
 Минимальная единица для отрисовки на сцене – точка. Этот интерфейс позволяет описать как классы самих точек, так и составные из них объекты.
 
-**Примеры реализации:** PointsMeshObject, TetrahedronsMeshObjects.
+**Примеры реализации:** [PointsMeshObject](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Common/Clouds/Meshes/PointsMeshObject.cs), [TetrahedronsMeshObjects](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Common/Clouds/Meshes/TetrahedronsMeshObject.cs).
 
 ### Свойства и методы:
 ```
@@ -71,7 +71,7 @@
 
 Описывает более высокоуровневую сущность над объектами, реализующими интерфейс IPointsMeshObject. 
 
-**Пример реализации:** FastPointCloud.
+**Пример реализации:** [FastPointCloud](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Common/Clouds/FastPointCloud.cs).
 
 ### Методы:
 ```
@@ -90,7 +90,7 @@
 
 Описание контейнера для управления коллекцией объектов, отображающихся на сцене. 
 
-**Примеры реализации:** SlamPointsContainer, SlamObservationsContainer.
+**Примеры реализации:** [SlamPointsContainer](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Common/Containers/SlamPointsContainer.cs), [SlamObservationsContainer](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Common/Containers/SlamObservationsContainer.cs).
 
 ### Методы:
 ```
@@ -115,7 +115,7 @@
 
 Описание контейнера для управления коллекцией линий, отображающихся на сцене. 
 
-**Пример реализации:** SlamLinesContainer.
+**Пример реализации:** [SlamLinesContainer](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Common/Containers/SlamLinesContainer.cs).
 
 ### Методы:
 ```
@@ -129,7 +129,7 @@
 
 Абстрактный класс для создания новых реализаций парсинга для разных типов пакетов.
 
-**Примеры реализации:** SlamPackageParser, TrackingPackageParser.
+**Примеры реализации:** [SlamPackageParser](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Common/Data/Parsers/SlamPackageParser.cs), [TrackingPackageParser](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Common/Data/Parsers/TrackingPackageParser.cs).
 
 ### Поля и методы:
 ```
@@ -145,7 +145,7 @@
 
 Абстрактный класс, описывающий перерисовку на сцене табло с значениями. 
 
-**Примеры реализации:** SlamPackageInfoPresenter, TrackingPackagePresenter. 
+**Примеры реализации:** [SlamPackageInfoPresenter (offline)](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Offline/Presenters/SlamPackageInfoPresenter.cs), [TrackingPackagePresenter (online)](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Online/Presenters/TrackingPackagePresenter.cs). 
 
 ### Методы:
 ```
