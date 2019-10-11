@@ -153,14 +153,14 @@ Abstract class for creating of new implementations of parser for different types
 
 Abstract class that describes redrawing of scoreboard with values at the scene.
 
-**Implementation examples:** SlamPackageInfoPresenter, TrackingPackagePresenter.
+**Implementation examples:** [SlamPackageInfoPresenter (offline)](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Offline/Presenters/SlamPackageInfoPresenter.cs), [TrackingPackagePresenter (online)](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Online/Presenters/TrackingPackagePresenter.cs).
 
 ### Methods:
 ```
-    _public abstract void Repaint();
-    _public abstract void Clear();
+    public abstract void Repaint();
+    public abstract void Clear();
 ```
-It inherits _Present_ function from _PackagePresenter. This function should choose a presenter for drawing the information from package on scoreboard.
+It inherits _Present_ function from _PackagePresenter_. This function should choose a presenter for drawing the information from package on scoreboard.
 ```
     public abstract void Present(IPackage package);
 ```
