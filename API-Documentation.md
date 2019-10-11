@@ -42,7 +42,7 @@ All commanders are inherited from abstract class _PackageViewUpdateCommander_. T
 
 This interface implements Chain of Responsibility between implementations of one interface or inheritors of one abstract class. 
 
-**Implementation examples:** [DataParser](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Common/Data/Parsers/DataParser.cs), [PackagePresenter](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Common/Presenters/PackagePresenter.cs) and etc.
+**Implementation examples:** [DataParser](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Common/Data/Parsers/DataParser.cs), [PackagePresenter](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Common/Presenters/PackagePresenter.cs), [SlamPackagePresenter (online)](https://github.com/dioram/Elektronik-Tools-2.0/blob/master/Assets/Scripts/Online/Presenters/SlamPackagePresenter.cs) and etc.
 
 ### Methods:
 ```
